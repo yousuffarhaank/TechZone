@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="./img/logo.png" type="image/x-icon">
+  <title>Techzone</title>
+  <style>
+    /* Full-screen loader */
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #f4f4f4;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    .loader {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .logo {
+      width: 120px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    .spinner {
+      border: 6px solid #f3f3f3;
+      border-top: 6px solid #d54949;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    .loading-text {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loader">
+    <!-- Logo -->
+    <img src="./img/logo.png" alt="Logo" class="logo">
+    <!-- Spinner -->
+    <div class="spinner"></div>
+    <!-- Loading Text -->
+    <p class="loading-text">Loading...</p>
+  </div>
+
+  <!-- JavaScript for navigation -->
+  <script>
+    // Redirect to home page after 3 seconds
+    setTimeout(() => {
+      window.location.href = "index1.html"; // Replace with your home page URL
+    }, 3000);
+  </script>
+</body>
+</html>

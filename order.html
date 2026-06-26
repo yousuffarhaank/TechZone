@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+    <link rel="shortcut icon" href="./img/logo.png" type="image/x-icon">
+    <title>Techzone</title></head>
+<body>
+    <section class="bg-gray-50 py-16 px-6" id="pricing">
+        <div class="container mx-auto max-w-6xl">
+          <!-- Product Information -->
+          <div class="flex flex-col md:flex-row items-center mb-12">
+            <!-- Product Image -->
+            <div class="md:w-1/2 mb-6 md:mb-0">
+              <img 
+                src="https://media.croma.com/image/upload/v1674053346/Croma%20Assets/Communication/Headphones%20and%20Earphones/Images/246220_0_nnlgdz.png" 
+                alt="Boat Headset" 
+                class="w-52 h-auto rounded-lg mx-auto "
+              >
+            </div>
+      
+            <!-- Product Details -->
+            <div class="md:w-1/2 text-center md:text-left">
+              <h2 class="text-3xl font-bold text-gray-800 mb-4">Boat Rockerz Headset</h2>
+              <p class="text-lg text-gray-600 mb-4">
+                Experience immersive sound with the Boat Rockerz Headset. Dive into the world of crystal-clear audio with deep bass and seamless connectivity. Perfect for work, play, or anything in between.
+              </p>
+      
+              <p class="text-2xl font-bold text-red-600 mb-6">₹10,499</p>
+      
+              <!-- Quantity Selector -->
+              <div class="flex items-center mb-6 justify-center md:justify-start">
+                <label for="quantity" class="text-gray-700 text-lg mr-4">Quantity:</label>
+                <button onclick="decreaseQuantity()" class="bg-gray-200 text-gray-800 px-3 py-1 rounded-l-md">-</button>
+                <input 
+                  id="quantity" 
+                  type="number" 
+                  value="1" 
+                  min="1" 
+                  max="10" 
+                  class="border-t border-b border-gray-300 px-4 py-2 w-16 text-center"
+                  readonly
+                >
+                <button onclick="increaseQuantity()" class="bg-gray-200 text-gray-800 px-3 py-1 rounded-r-md">+</button>
+              </div>
+      
+              <!-- Order Button -->
+              <a href="#" class="bg-red-600 text-white px-8 py-3 rounded-md shadow-md hover:bg-red-700 transition">Add to Cart</a>
+            </div>
+          </div>
+      
+          <!-- Pricing Options -->
+          <div class="bg-white p-8 rounded-lg shadow-md mb-12">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6">Choose Your Plan</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <!-- Pricing Option 1 -->
+              <div class="bg-gray-100 p-6 rounded-lg shadow-md text-center">
+                <h4 class="text-xl font-semibold text-gray-800 mb-4">Standard Plan</h4>
+                <p class="text-2xl font-bold text-red-600 mb-4">₹10,499</p>
+                <p class="text-gray-600 mb-4">One-time payment</p>
+                <ul class="text-left text-gray-600 mb-6">
+                  <li>✔ Free Shipping</li>
+                  <li>✔ 1-Year Warranty</li>
+                  <li>✔ 24/7 Customer Support</li>
+                </ul>
+                <a href="#" class="bg-red-600 text-white px-6 py-3 rounded-md shadow-md hover:bg-red-700 transition">Buy Now</a>
+              </div>
+      
+              <!-- Pricing Option 2 -->
+              <div class="bg-gray-100 p-6 rounded-lg shadow-md text-center">
+                <h4 class="text-xl font-semibold text-gray-800 mb-4">Subscription Plan</h4>
+                <p class="text-2xl font-bold text-red-600 mb-4">₹999/month</p>
+                <p class="text-gray-600 mb-4">Billed monthly</p>
+                <ul class="text-left text-gray-600 mb-6">
+                  <li>✔ Free Shipping</li>
+                  <li>✔ 1-Year Warranty</li>
+                  <li>✔ 24/7 Customer Support</li>
+                </ul>
+                <a href="#" class="bg-red-600 text-white px-6 py-3 rounded-md shadow-md hover:bg-red-700 transition">Subscribe Now</a>
+              </div>
+      
+              <!-- Pricing Option 3 -->
+              <div class="bg-gray-100 p-6 rounded-lg shadow-md text-center">
+                <h4 class="text-xl font-semibold text-gray-800 mb-4">Family Plan</h4>
+                <p class="text-2xl font-bold text-red-600 mb-4">₹15,499</p>
+                <p class="text-gray-600 mb-4">One-time payment for 2 headsets</p>
+                <ul class="text-left text-gray-600 mb-6">
+                  <li>✔ Free Shipping</li>
+                  <li>✔ 2-Year Warranty</li>
+                  <li>✔ 24/7 Customer Support</li>
+                </ul>
+                <a href="#" class="bg-red-600 text-white px-6 py-3 rounded-md shadow-md hover:bg-red-700 transition">Buy Now</a>
+              </div>
+            </div>
+          </div>
+      
+          <!-- Order Summary -->
+          <div class="bg-white p-8 rounded-lg shadow-md">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6">Order Summary</h3>
+            <div class="flex justify-between text-gray-600 mb-4">
+              <span>Boat Rockerz Headset</span>
+              <span>₹10,499</span>
+            </div>
+            <div class="flex justify-between text-gray-600 mb-4">
+              <span>Quantity</span>
+              <span id="order-quantity">1</span>
+            </div>
+            <div class="flex justify-between font-bold text-gray-800 mb-6">
+              <span>Total</span>
+              <span id="order-total">₹10,499</span>
+            </div>
+            <a href="#" class="bg-red-600 text-white px-8 py-3 rounded-md shadow-md hover:bg-red-700 transition">Proceed to Checkout</a>
+          </div>
+        </div>
+      </section>
+      
+      <script>
+        let quantity = 1;
+        const price = 10499; // Updated price in INR
+      
+        function updateOrderSummary() {
+          document.getElementById('order-quantity').innerText = quantity;
+          document.getElementById('order-total').innerText = `₹${(quantity * price).toFixed(2)}`;
+        }
+      
+        function increaseQuantity() {
+          quantity++;
+          document.getElementById('quantity').value = quantity;
+          updateOrderSummary();
+        }
+      
+        function decreaseQuantity() {
+          if (quantity > 1) {
+            quantity--;
+            document.getElementById('quantity').value = quantity;
+            updateOrderSummary();
+          }
+        }
+      </script>
+        
+</body>
+</html>

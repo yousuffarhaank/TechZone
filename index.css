@@ -1,0 +1,101 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #d54949;
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #d54949;
+}
+body,html{
+  overflow-x: hidden;
+  scroll-behavior: smooth !important;
+}
+nav{
+  animation: pop-up 1s ease-out forwards; /* Apply the animation */
+}
+#home {
+  padding-top: 6rem; /* Adjust as needed */
+  padding-bottom: 6rem; /* Adjust as needed */
+}
+
+.hero-img {
+  max-width: 500px;
+  width: 100%;
+  margin: -10% auto;
+  filter: drop-shadow(0px 10px 5px rgba(230, 80, 80, 0.586));
+}
+#home{
+  animation: pop-up 1s ease-out forwards; /* Apply the animation */
+}
+
+@keyframes pop-up {
+  0% {
+      transform: scale(0.5); /* Start smaller */
+      opacity: 0; /* Start with no opacity */
+  }
+  100% {
+      transform: scale(1); /* Scale to original size */
+      opacity: 1; /* Fade in */
+  }
+}
+
+
+  .custom-margin {
+    margin-left: 50px;
+    margin-right: 50px;
+}
+.b1{
+  background-image: url(./img/IMG-20241212-WA0015.jpg);
+  background-size: cover;
+}
+.b2{
+  background-image: url(./img/IMG-20241212-WA0030.jpg);
+  background-size: cover;
+}
+.p{
+  /* height: 80vh; */
+  background-image: url('./img/bg\ iphone.jpg');
+  background-attachment: fixed;
+  background-size: cover;
+  margin: 0% 10%;
+  border-radius: 10px;
+} 
+.pro,.cat{
+cursor: pointer;  
+}
+.cat:hover{
+  transform: scale(1.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+
+@media (max-width:900px) {
+  .au{
+    display: none;
+  }
+  .hero-img {
+    max-width: 300px;
+    margin: 0% auto;
+
+  }  
+  #home {
+    padding-left: 0; /* Adjust as needed */
+    padding-right: 27%; /* Adjust as needed */
+  }
+}

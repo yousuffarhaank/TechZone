@@ -1,0 +1,407 @@
+<!-- HTML -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./img/logo.png" type="image/x-icon">
+    <title>Techzone</title>
+    <script src="script.js" defer></script>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  
+  <nav class="bg-white dark:bg-gray-900 fixed w-full z-20 top-0 start-0 border-b border-gray-200 dark:border-gray-600">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+      <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="./img/logo.png" class="h-8" alt="Flowbite Logo">
+      </a>
+      <div class="flex md:order-2 space-x-3 md:space-x-3 rtl:space-x-reverse">
+        <button type="button" class="text-white bg-red-600 hover:bg-red-800 focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-lg text-sm px-4 py-2 text-center dark:bg-red-600 dark:hover:bg-red-700 dark:focus:ring-red-800 au">Sign Up</button>
+        <button type="button" class="text-white bg-red-600 hover:bg-red-800 focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-lg text-sm px-4 py-2 text-center dark:bg-red-600 dark:hover:bg-red-700 dark:focus:ring-red-800 au">Log In</button>
+  
+        <button id="menu-toggle" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-sticky" aria-expanded="false">
+          <span class="sr-only">Open main menu</span>
+          <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+          </svg>
+        </button>
+      </div>
+      <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+        <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+          <li>
+            <a href="#home" class="block py-2 px-3 text-white bg-red-500 rounded md:bg-transparent md:text-red-700 md:p-0 md:dark:text-red-500" aria-current="page">Home</a>
+          </li>
+          <li>
+            <a href="#categories" class="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:hover:text-red-500 md:p-0 md:dark:hover:text-red-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Categories</a>
+          </li>
+          <li>
+            <a href="#product" class="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:hover:text-red-700 md:p-0 md:dark:hover:text-red-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Product</a>
+          </li>
+          <li>
+            <a href="#contact" class="block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:hover:text-red-700 md:p-0 md:dark:hover:text-red-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  
+<section class="bg-gray-50" id="home">
+  <div class="container mx-auto flex flex-col md:flex-row items-center py-24 px-6 custom-margin">
+    <!-- Left Content -->
+    <div class="md:w-1/2 text-center md:text-left">
+      <p class="text-red-500 text-lg font-bold">EXPERIENCE IMMERSIVE SOUND</p>
+      <h1 class="text-3xl md:text-5xl font-bold my-4">Boat Rockerz Headset</h1>
+      <p class="text-gray-700 text-sm md:text-lg mb-6">
+        Dive into the world of crystal-clear audio with deep bass and seamless connectivity. 
+        Engineered for comfort and built for endless listening.
+      </p>
+      <a href="#" class="bg-red-600 text-white px-6 py-3 rounded-md shadow-md hover:bg-red-700 transition">Shop Now →</a>
+    </div>
+
+    <!-- Right Image -->
+    <div class="md:w-1/2 mt-8 md:mt-0 flex justify-center">
+      <img 
+        src="https://media.croma.com/image/upload/v1674053346/Croma%20Assets/Communication/Headphones%20and%20Earphones/Images/246220_0_nnlgdz.png" 
+        alt="Boat Headset" 
+        class="w-3/4 md:w-full max-w-lg hero-img"
+      >
+    </div>
+  </div>
+</section>
+
+
+  
+  
+
+
+    <!-- Trending Categories Section -->
+    <section class="py-12 bg-white" id="categories">
+      <div class="container mx-auto px-6">
+          <h2 class="text-2xl font-bold text-gray-800 mb-6 custom-margin">Trending Categories</h2>
+          <div class="grid grid-cols-2 md:grid-cols-6 gap-4">
+              <div class="text-center cat">
+                  <img src="./img/iphone.jpg" alt="iPhone" class="mx-auto w-24 h-24">
+                  <p class="mt-2 text-sm text-gray-700">iPhone</p>
+              </div>
+              <div class="text-center cat">
+                  <img src="./img/speaker.jpg" alt="Mini Speakers" class="mx-auto w-24 h-24">
+                  <p class="mt-2 text-sm text-gray-700">Mini Speakers</p>
+              </div>
+              <div class="text-center cat">
+                  <img src="./img/tablet.png" alt="Tablets" class="mx-auto w-24 h-24">
+                  <p class="mt-2 text-sm text-gray-700">Tablets</p>
+              </div>
+              <div class="text-center cat">
+                  <img src="./img/headset.jpg" alt="Headphones" class="mx-auto w-24 h-24">
+                  <p class="mt-2 text-sm text-gray-700">Headphones</p>
+              </div>
+              <div class="text-center cat">
+                  <img src="./img/watch.webp" alt="Laptop" class="mx-auto w-24 h-24">
+                  <p class="mt-2 text-sm text-gray-700">Watchs</p>
+              </div>
+              <div class="text-center cat">
+                  <img src="./img/earbuds.jpg" alt="Accessories" class="mx-auto w-24 h-24">
+                  <p class="mt-2 text-sm text-gray-700">Accessories</p>
+              </div>
+          </div>
+      </div>
+  </section>
+  
+
+
+
+<section 
+  class="flex flex-col md:flex-row items-center justify-between bg-gray-100 p-8 bg-cover bg-center text-white p">
+  <div class="max-w-lg custom-margin bg-black bg-opacity-60 p-6 rounded-md text-center mx-auto time">
+    <h1 class="text-4xl font-bold">Up To 25% Discount</h1>
+    <p class="text-lg mt-2">Check it Out</p>
+  
+    </div>
+    <button href="#" class="inline-block bg-red-600 text-white text-lg font-semibold mt-6 px-6 py-3 rounded-md hover:bg-red-500">
+      Shop Now
+    </button>
+  </div>
+</section>
+  
+      <section class="p-8 custom-margin" id="product">
+        <h2 class="text-2xl font-semibold text-gray-800">Popular Products</h2>
+        <div class="flex items-center gap-4 mt-4">
+          <a href="#" class="text-red-500 font-medium border-b-2 border-red-500">Accessories</a>
+          <a href="#" class="text-gray-600 hover:text-gray-800">iPhone</a>
+          <a href="#" class="text-gray-600 hover:text-gray-800">Laptop</a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mt-6">
+          <!-- Product Card -->
+          <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition pro">
+            <img src="./img/IMG-20241212-WA0005.jpg" alt="DroSafe Charger" class="w-full h-40 object-cover rounded-md">
+            <h3 class="mt-4 text-lg font-medium text-gray-800">DroSafe Charger</h3>
+            <p class="mt-2 text-gray-600">
+              <span class="line-through text-gray-400">₹75</span>
+              <span class="font-bold text-red-500">$55.00</span>
+            </p>
+            <button class="mt-4 bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-600">
+              <a href="order.html"> Buy Now</a>
+            </button>
+          </div>
+          <!-- Repeat Product Card -->
+          <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition pro">
+            <img src="./img/IMG-20241212-WA0010.jpg" alt="Drou Watch Ultra" class="w-full h-40 object-cover rounded-md">
+            <h3 class="mt-4 text-lg font-medium text-gray-800">Drou Watch Ultra</h3>
+            <p class="mt-2 text-gray-600">
+              <span class="line-through text-gray-400">$85.00</span>
+              <span class="font-bold text-red-500">$70.00</span>
+            </p>
+            <button class="mt-4 bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-600">
+              <a href="order.html"> Buy Now</a>
+            </button>
+          </div>
+          <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition pro">
+            <img src="./img/IMG-20241212-WA0022.jpg" alt="Drou Watch Ultra" class="w-full h-40 object-cover rounded-md">
+            <h3 class="mt-4 text-lg font-medium text-gray-800">Drou Watch Ultra</h3>
+            <p class="mt-2 text-gray-600">
+              <span class="line-through text-gray-400">$85.00</span>
+              <span class="font-bold text-red-500">$70.00</span>
+            </p>
+            <button class="mt-4 bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-600">
+              <a href="order.html"> Buy Now</a>
+            </button>
+          </div>
+          <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition pro">
+            <img src="./img/IMG-20241212-WA0026.jpg" alt="Drou Watch Ultra" class="w-full h-40 object-cover rounded-md">
+            <h3 class="mt-4 text-lg font-medium text-gray-800">Drou Watch Ultra</h3>
+            <p class="mt-2 text-gray-600">
+              <span class="line-through text-gray-400">$85.00</span>
+              <span class="font-bold text-red-500">$70.00</span>
+            </p>
+            <button class="mt-4 bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-600">
+              <a href="order.html"> Buy Now</a>
+            </button>
+          </div>
+          <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition pro">
+            <img src="./img/IMG-20241212-WA0028.jpg" alt="Drou Watch Ultra" class="w-full h-40 object-cover rounded-md">
+            <h3 class="mt-4 text-lg font-medium text-gray-800">Drou Watch Ultra</h3>
+            <p class="mt-2 text-gray-600">
+              <span class="line-through text-gray-400">$85.00</span>
+              <span class="font-bold text-red-500">$70.00</span>
+            </p>
+            <button class="mt-4 bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-600">
+              <a href="order.html"> Buy Now</a>
+            </button>
+          </div><div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition pro">
+            <img src="./img/IMG-20241212-WA0030.jpg" alt="Drou Watch Ultra" class="w-full h-40 object-cover rounded-md">
+            <h3 class="mt-4 text-lg font-medium text-gray-800">Drou Watch Ultra</h3>
+            <p class="mt-2 text-gray-600">
+              <span class="line-through text-gray-400">$85.00</span>
+              <span class="font-bold text-red-500">$70.00</span>
+            </p>
+            <button class="mt-4 bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-600">
+              <a href="order.html"> Buy Now</a>
+            </button>
+          </div><div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition pro">
+            <img src="./img/IMG-20241212-WA0031.jpg" alt="Drou Watch Ultra" class="w-full h-40 object-cover rounded-md">
+            <h3 class="mt-4 text-lg font-medium text-gray-800">Drou Watch Ultra</h3>
+            <p class="mt-2 text-gray-600">
+              <span class="line-through text-gray-400">$85.00</span>
+              <span class="font-bold text-red-500">$70.00</span>
+            </p>
+            <button class="mt-4 bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-600">
+              <a href="order.html"> Buy Now</a>
+            </button>
+          </div><div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition pro">
+            <img src="./img/IMG-20241212-WA0037.jpg" alt="Drou Watch Ultra" class="w-full h-40 object-cover rounded-md">
+            <h3 class="mt-4 text-lg font-medium text-gray-800">Drou Watch Ultra</h3>
+            <p class="mt-2 text-gray-600">
+              <span class="line-through text-gray-400">$85.00</span>
+              <span class="font-bold text-red-500">$70.00</span>
+            </p>
+            <button class="mt-4 bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-600">
+              <a href="order.html"> Buy Now</a>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="py-8 px-4">
+        <div class="max-w-6xl mx-auto">
+          <div class="flex justify-between items-center mb-6">
+            <h2 class="text-2xl font-semibold text-gray-800">Blog & Events</h2>
+            <a href="#" class="text-red-600 font-medium hover:underline">View all Events</a>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Blog Box -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+              <img src="./img/IMG-20241212-WA0020.jpg" alt="Blog 1" class="w-full h-72 object-cover">
+              <div class="p-4">
+                <p class="text-sm text-gray-500">January 21, 2023</p>
+                <h3 class="text-lg font-semibold text-gray-800 mt-2">Music magnate headphones</h3>
+              </div>
+            </div>
+            <!-- Repeat Blog Box -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+              <img src="./img/IMG-20241212-WA0014.jpg" alt="Blog 2" class="w-full h-72 object-cover">
+              <div class="p-4">
+                <p class="text-sm text-gray-500">January 21, 2023</p>
+                <h3 class="text-lg font-semibold text-gray-800 mt-2">MacBook Air labore et dolore</h3>
+              </div>
+            </div>
+            <!-- Repeat Blog Box -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+              <img src="./img/IMG-20241212-WA0004.jpg" alt="Blog 3" class="w-full h-72 object-cover">
+              <div class="p-4">
+                <p class="text-sm text-gray-500">January 21, 2023</p>
+                <h3 class="text-lg font-semibold text-gray-800 mt-2">Ipsum available but the majority</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <section class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+            <!-- Text Content -->
+            <div class="text-center lg:text-left">
+              <h2 class="text-4xl font-bold text-gray-800 mb-4">About Us</h2>
+              <p class="text-gray-600 text-lg mb-6">
+                Welcome to our platform, where innovation meets excellence. Our mission is to deliver top-notch services that meet your needs and exceed your expectations. With a passionate team and years of expertise, we are dedicated to making a difference.
+              </p>
+              <a href="#" class="inline-block px-6 py-3 bg-red-600 text-white text-lg font-medium rounded-lg hover:bg-red-700 transition duration-300">
+                Learn More
+              </a>
+            </div>
+            <!-- Image Content -->
+            <div class="flex justify-center lg:justify-end">
+              <img src="./img/logo.png" alt="About Us" class="w-full max-w-md lg:max-w-lg rounded-lg">
+            </div>
+          </div>
+        </div>
+      </section>
+      
+
+
+          <section class="py-16 bg-white text-center">
+            <div class="max-w-3xl mx-auto">
+              <h2 class="text-sm font-medium text-gray-500 uppercase">Big Discount</h2>
+              <h1 class="text-3xl font-bold text-gray-800 mt-2">Google Pixel Smart Phone</h1>
+              <p class="text-xl font-semibold text-red-500 mt-4">$350.00</p>
+              <a href="#" class="mt-6 inline-block bg-red-500 text-white px-6 py-3 rounded-md text-lg font-medium hover:bg-red-600">
+                Shop Now
+              </a>
+            </div>
+            <div class="mt-8 flex justify-center items-center gap-6">
+              <img src="./img/IMG-20241212-WA0029.jpg" alt="Laptop" class="h-40 w-auto rounded">
+              <img src="./img/IMG-20241212-WA0033.jpg" alt="Tablet" class="h-40 w-auto rounded">
+              <img src="./img/IMG-20241212-WA0035.jpg" alt="Phone" class="h-40 w-auto rounded">
+            </div>
+          </section>
+
+          <section class="py-12 bg-gray-50">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+              <!-- Feature Item -->
+              <div>
+                <div class="text-blue-500 text-4xl mb-4">🌟</div>
+                <h3 class="text-lg font-semibold text-gray-800">Quality Services</h3>
+                <p class="text-gray-600 mt-2">We deliver exceptional services that exceed expectations, ensuring customer satisfaction.</p>
+              </div>
+              <!-- Feature Item -->
+              <div>
+                <div class="text-green-500 text-4xl mb-4">🤝</div>
+                <h3 class="text-lg font-semibold text-gray-800">Trusted by Many</h3>
+                <p class="text-gray-600 mt-2">Our clients trust us to bring value and reliability to every project we take on.</p>
+              </div>
+              <!-- Feature Item -->
+              <div>
+                <div class="text-purple-500 text-4xl mb-4">🚀</div>
+                <h3 class="text-lg font-semibold text-gray-800">Innovation at Core</h3>
+                <p class="text-gray-600 mt-2">We embrace innovation and creativity to drive impactful results for our customers.</p>
+              </div>
+            </div>
+          </section>
+          
+
+          
+          <footer class="bg-red-600 text-gray-300 py-8"id="contact">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-4">
+              <!-- Contact Section -->
+              <div>
+                <h4 class="text-lg font-semibold text-white mb-4">Contact</h4>
+                <ul class="space-y-2">
+                  <li>1234 Main Street</li>
+                  <li>City, Country</li>
+                  <li>Phone: +1 234 567 890</li>
+                  <li>Email: support@example.com</li>
+                </ul>
+              </div>
+              
+              <!-- Information Section -->
+              <div>
+                <h4 class="text-lg font-semibold text-white mb-4">Information</h4>
+                <ul class="space-y-2">
+                  <li><a href="#" class="hover:text-red-500">About Us</a></li>
+                  <li><a href="#" class="hover:text-red-500">Privacy Policy</a></li>
+                  <li><a href="#" class="hover:text-red-500">Terms & Conditions</a></li>
+                  <li><a href="#" class="hover:text-red-500">Blog</a></li>
+                </ul>
+              </div>
+              
+              <!-- Customer Service Section -->
+              <div>
+                <h4 class="text-lg font-semibold text-white mb-4">Customer Service</h4>
+                <ul class="space-y-2">
+                  <li><a href="#" class="hover:text-red-500">FAQs</a></li>
+                  <li><a href="#" class="hover:text-red-500">Shipping & Returns</a></li>
+                  <li><a href="#" class="hover:text-red-500">Track Your Order</a></li>
+                  <li><a href="#" class="hover:text-red-500">Contact Support</a></li>
+                </ul>
+              </div>
+              
+              <!-- Download Our App Section -->
+              <div>
+                <h4 class="text-lg font-semibold text-white mb-4">Download Our App</h4>
+                <p class="mb-4">Get access to exclusive deals and features.</p>
+                <div class="flex space-x-4">
+                  <a href="#" class="block">
+                    <img src="./img/Google_Play_Store_badge_EN.svg.webp" alt="Google Play" class="h-10">
+                  </a>
+                  <a href="#" class="block">
+                    <img src="./img/app store.png" alt="App Store" class="h-10">
+                  </a>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Copyright Section -->
+            <div class="mt-8 border-t border-white-700 pt-4 text-center">
+              <p class="text-sm">© 2024 Techzone. All Rights Reserved.</p>
+            </div>
+          </footer>
+          
+        
+        
+
+    <script>
+        const menuToggle = document.getElementById("menu-toggle");
+        const navbarItems = document.getElementById("navbar-sticky");
+      
+        // Add event listener to toggle the mobile menu
+        menuToggle.addEventListener("click", () => {
+          const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+          menuToggle.setAttribute("aria-expanded", !isExpanded);
+          navbarItems.classList.toggle("hidden");
+        });
+setTimeout(function() {
+    document.getElementById('popupAd').classList.remove('hidden');
+  }, 5000);
+  
+  // Close the popup when the close button is clicked
+  document.getElementById('closeBtn').addEventListener('click', function() {
+    document.getElementById('popupAd').classList.add('hidden');
+  });
+  
+    </script>
+</body>
+</html>
